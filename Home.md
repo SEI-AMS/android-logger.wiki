@@ -13,4 +13,4 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 
 # android-logger
 
-android-logger is a the library used by KD-Cloudlet for logging. It follows
+android-logger is a the library used by KD-Cloudlet for logging. It is based on the Simple Logging Facade for Java ([SLF4J](http://slf4j.org/)).
